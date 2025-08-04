@@ -1,0 +1,6 @@
+transformers
+torch 
+sentence-transformers 
+qdrant-client
+scikit-learn 
+numpy
